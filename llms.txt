@@ -1,0 +1,2 @@
+# Lipi
+> Open source AI agent skill that audits and localises apps and websites for every Indian state and language. Modes: /lipi audit and /lipi root. Deep packs for Malayalam, Hindi, Tamil, Telugu, Kannada, Bengali, Marathi; all 22 scheduled languages in architecture. Natural app phrasing, local names, real addresses with PIN, Indian formats. No API key. MIT, by Pixel Culture. Install: npx skills add pixel-culture/lipi-skill. Designer sibling: github.com/pixel-culture/lipi-figma.

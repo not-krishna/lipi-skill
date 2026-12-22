@@ -1,0 +1,37 @@
+{
+  "app": {
+    "welcome": "Welcome back, {name}!",
+    "tagline": "Groceries in a jiffy, rain or shine",
+    "home": "Home",
+    "search": "Search",
+    "cart": "Cart",
+    "my_orders": "My orders",
+    "offers": "Offers",
+    "profile": "Profile",
+    "settings": "Settings",
+    "notifications": "Notifications"
+  },
+  "product": {
+    "add_to_cart": "Add to cart",
+    "free_delivery": "Free delivery",
+    "price": "$12.99",
+    "delivery_by": "Delivery by 12/24/2026",
+    "see_all": "See all"
+  },
+  "checkout": {
+    "name": "Name",
+    "address": "Address",
+    "sample_name": "John Smith",
+    "sample_address": "742 Evergreen Terrace, Springfield, IL 62704",
+    "sample_phone": "(555) 013-4471",
+    "total": "Total",
+    "pay_now": "Pay now",
+    "continue": "Continue",
+    "order_placed": "Order placed",
+    "delivery_address": "Delivery address"
+  },
+  "promo": {
+    "headline": "Thanksgiving blowout: up to 50% off turkey and pumpkin pie",
+    "subtext": "Don't miss out, folks. This deal is a no-brainer!"
+  }
+}
