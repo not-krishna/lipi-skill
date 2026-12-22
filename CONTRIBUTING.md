@@ -25,3 +25,34 @@ The best first contribution is a language pack, or a native-speaker pass on phra
 - No em dash character in any file. Use commas, colons, periods or plain hyphens.
 - India is never one locale. Name the state, language, script and audience in every example.
 - Be kind in reviews. Language is identity; corrections are gifts.
+
+## Labels
+
+| Label | Meaning |
+|---|---|
+| `good first issue` | Small, well scoped, no setup needed |
+| `native-review` | Needs a native speaker to confirm or correct phrasing |
+| `language-pack` | New or deepened language or region pack |
+| `bug` | Wrong, broken or unnatural output |
+| `data` | Names, localities, PIN or format data |
+| `docs` | README and guide improvements |
+| `help wanted` | Maintainers would love a hand here |
+
+## Phrase confidence rules
+
+- **standard**: phrasing real apps in this language use today. Only mark standard if you have seen it in production apps or you are a native speaker certain of it.
+- **good**: natural and correct, but a native review would still help.
+- **needs native review**: best effort. Say so plainly. An honest mark is a contribution, a confident guess is a bug.
+- Keep loanwords apps keep: OTP, UPI, offer, delivery, cart. Do not purify what users actually read.
+- Short and respectful beats literal and long. UI space is real.
+
+## Review process
+
+1. Open an issue first for a new pack, so work is not duplicated. Small fixes can go straight to a pull request.
+2. A maintainer checks structure, safety rules and confidence honesty. Language correctness is judged by native speakers; if none is available yet, phrases stay marked needs native review and still merge.
+3. Expect a first response within a few days. If a week passes, ping the issue politely.
+4. Merged contributors are credited in the pack file. Tell us the name you want used.
+
+## Response expectations
+
+Maintainers triage new issues with labels, answer questions, and review pull requests in the open. Forks are welcome under MIT; if you build something with Lipi, tell us in an issue so we can link it.

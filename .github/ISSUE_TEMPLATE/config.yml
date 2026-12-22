@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Lipi for Figma (designer sibling)
+    url: https://github.com/pixel-culture/lipi-figma
+    about: Issues with the Figma plugin belong in that repo.

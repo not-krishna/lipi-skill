@@ -44,9 +44,17 @@ Every state and union territory is a valid target. See `skills/lipi/references/i
 
 India is not one locale. A product for Kochi and a product for Kanpur differ in language, terms, names, food, festivals and formats. Lipi treats the state and audience as the unit, keeps English loanwords where Indian apps keep them (OTP, UPI, delivery), and marks every phrase with a confidence level. Native speakers decide; Lipi says so openly.
 
-## Contributing
+## Contribute
 
-Add a language pack, improve a phrase, or review as a native speaker. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Lipi grows language by language, and the people who speak each language are the experts. Easy first contributions, no setup needed:
+
+- **Native review a phrase.** Pick phrases marked needs native review in your language, confirm or correct them. Fifteen minutes, real impact.
+- **Add localities.** Real neighbourhoods and correct PIN ranges for your city, so addresses feel born there.
+- **Add names.** Common regional names in native script and latin, fictional as persons.
+- **Claim a language pack.** Fifteen scheduled languages are planned and unclaimed. Open a language pack issue and build yours.
+- **Fix data.** A wrong PIN, an unnatural term, a festival note that misses your region.
+
+Good first issues are labelled `good first issue`, `native-review` and `language-pack`. Start with [CONTRIBUTING.md](CONTRIBUTING.md), it walks through adding a pack step by step. Every contributor is credited, and maintainers respond to issues and pull requests within a few days.
 
 ## License
 
