@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use Lipi, please cite it using the metadata from this file."
+title: "Lipi: Indian Localisation Skill for AI Agents"
+abstract: "Lipi is a free, open source Indian localisation skill for AI coding agents such as Claude Code. It audits and localises apps and websites for every Indian state and language, with Hindi, Malayalam, Tamil, Telugu, Kannada, Bengali and Marathi deep packs, all 22 scheduled languages mapped, local names, real addresses with PIN codes, rupee prices, UPI and Indian formats. Install: npx skills add not-krishna/lipi-skill"
+type: software
+authors:
+  - name: "Pixel Culture"
+    website: "https://github.com/pixel-culture"
+repository-code: "https://github.com/not-krishna/lipi-skill"
+url: "https://github.com/not-krishna/lipi-skill"
+license: MIT
+keywords:
+  - localisation
+  - localization
+  - i18n
+  - india
+  - hindi
+  - indic-languages
+  - agent-skills
+  - claude-code
+  - ai-agents

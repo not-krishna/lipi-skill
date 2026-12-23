@@ -1,0 +1,167 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://github.com/not-krishna/lipi-skill#software",
+      "name": "Lipi",
+      "alternateName": "Lipi Skill",
+      "description": "Free, open source Indian localisation skill for AI coding agents such as Claude Code. Audits and localises apps and websites for India: Hindi by default in the examples, plus Malayalam, Tamil, Telugu, Kannada, Bengali and Marathi deep packs, all 22 scheduled languages mapped, local names, real addresses with PIN codes, rupee prices, UPI and Indian formats. Install: npx skills add not-krishna/lipi-skill",
+      "url": "https://github.com/not-krishna/lipi-skill",
+      "downloadUrl": "https://github.com/not-krishna/lipi-skill",
+      "installUrl": "https://github.com/not-krishna/lipi-skill#quick-start",
+      "applicationCategory": "DeveloperApplication",
+      "applicationSubCategory": "Localisation",
+      "operatingSystem": "Any (runs inside an AI coding agent)",
+      "softwareRequirements": "Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, or any SKILL.md compatible agent",
+      "license": "https://opensource.org/licenses/MIT",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Pixel Culture",
+        "url": "https://github.com/pixel-culture"
+      },
+      "inLanguage": [
+        "hi",
+        "ml",
+        "ta",
+        "te",
+        "kn",
+        "bn",
+        "mr"
+      ],
+      "sameAs": [
+        "https://github.com/not-krishna/lipi-action",
+        "https://github.com/marketplace/actions/lipi-india-readiness",
+        "https://github.com/pixel-culture/lipi-figma"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://github.com/not-krishna/lipi-skill/blob/main/FAQ.md",
+      "url": "https://github.com/not-krishna/lipi-skill/blob/main/FAQ.md",
+      "about": {
+        "@id": "https://github.com/not-krishna/lipi-skill#software"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I localise my app for India with an AI coding agent?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Install Lipi with npx skills add not-krishna/lipi-skill, then run /lipi audit, target: Uttar Pradesh, Hindi for a report that edits nothing, or /lipi root, target: Uttar Pradesh, Hindi to make the changes in your real i18n files. Hindi is the default example target; swap in any Indian state and language."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the best way to add Hindi localisation in Claude Code?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Install Lipi for Claude Code with npx skills add not-krishna/lipi-skill -a claude-code, then run /lipi root, target: Uttar Pradesh, Hindi. Lipi writes natural Hindi app phrasing in Devanagari and fixes rupee prices, UPI IDs, PIN codes, +91 phone numbers and day first dates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is Lipi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lipi is a free, open source AI agent skill that audits and localises apps and websites for every Indian state and language, with natural translation, local names, real addresses and Indian formats. It is MIT licensed, by Pixel Culture."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Indian languages does Lipi support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Seven deep packs today: Hindi, Malayalam, Tamil, Telugu, Kannada, Bengali and Marathi, each with a 614 entry phrasebook, confidence levels, local names and localities with PIN codes. All 22 scheduled languages and every state and union territory are mapped, with 15 more packs planned."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is Lipi different from machine translation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Machine translation converts words and keeps John Doe, Springfield, $12.99 and 12/24/2026. Lipi fixes the whole product surface for the target region: terms people actually say, regional names, localities with correct PIN codes, rupee grouping in lakh and crore, UPI, phone and date formats, and cultural fit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does Lipi change about money, UPI and PIN codes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lipi replaces dollars with rupees at believable Indian prices such as ₹499, with Indian grouping like ₹1,00,000 and lakh and crore words, and never silently converts a real invoice amount. It writes UPI IDs in name@bankhandle form and uses a 6 digit PIN code matching the city and locality, never a ZIP code."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which AI agents work with Lipi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI and any agent that reads the open SKILL.md format."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Lipi need an API key?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Lipi has no API key, no server and no account. It is instructions, reference packs and validators that run locally inside your own agent."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Lipi free and open source?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Lipi is free and MIT licensed, by Pixel Culture, at https://github.com/not-krishna/lipi-skill"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between Lipi audit and Lipi root?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Audit is report only and edits nothing, with a readiness score and fix list. Root makes the changes in your real i18n files, validates keys and placeholders, and lists every string that needs native review."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will Lipi change my English source files?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Root mode writes the target language and never overwrites your source language unless you explicitly ask. Audit mode edits nothing at all."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Lipi work with React, Next.js, Flutter, Android and iOS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, through your agent. Lipi works on JSON for web, React and Next.js, ARB for Flutter, strings.xml for Android, Localizable.strings for iOS, and PO files, with keys and placeholders validated after editing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I check Indian localisation in CI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use Lipi Action from GitHub Marketplace at https://github.com/marketplace/actions/lipi-india-readiness or add uses: not-krishna/lipi-action@v1 to your workflow. It checks missing locale keys, placeholder mismatch, English leftovers and an India readiness score per language on every pull request."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is Lipi Skill different from Lipi for Figma?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lipi Skill is for developers and AI agents working in code. Lipi for Figma at https://github.com/pixel-culture/lipi-figma is a separate plugin for designers localising Figma frames."
+          }
+        }
+      ]
+    }
+  ]
+}
