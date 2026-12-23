@@ -1,7 +1,7 @@
 # Malayalam pack (മലയാളം)
 
 Deep pack. Script: Malayalam. Main regions: Kerala, Lakshadweep, Mahe (Puducherry).
-Phrases: 614 (308 standard, 262 good, 44 needs native review). Names: 14. Cities: 6. Localities: 18.
+Phrases: 1,028 (702 standard, 282 good, 44 needs native review). Names: 14. Cities: 6. Localities: 18.
 
 ## Format notes
 - Currency: rupee symbol with Indian grouping, for example ₹1,00,000 (lakh) and ₹1,00,00,000 (crore). Never $ or western grouping for Indian users.

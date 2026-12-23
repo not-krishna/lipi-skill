@@ -13,7 +13,7 @@ Establish before any work: state, language and script, city tier or rural/urban,
 ## References
 - references/india-formats.md: currency, numbers, phone, UPI, PIN, dates, units for all regions. Load for every audit and root, deep or planned pack.
 - references/india-overview.md: all 22 scheduled languages, states and UTs, scripts, pack status. Read it when the target is outside the deep packs or the mapping is unclear.
-- Deep packs, load only the target language: references/malayalam.md, hindi.md, tamil.md, telugu.md, kannada.md, bengali.md, marathi.md. Each carries 614 phrases with confidence marks, names, cities and localities with PIN, formats and do/do-not notes.
+- Deep packs, load only the target language: references/malayalam.md, hindi.md, tamil.md, telugu.md, kannada.md, bengali.md, marathi.md. Each carries 1,028 phrases with confidence marks, names, cities and localities with PIN, formats and do/do-not notes.
 - references/data/lipi-data.json: the same brain as structured data, for scripts and bulk work.
 - For a planned language with no deep pack yet: work from india-overview rules, mark every translated string needs native review, and say so in the summary. Never present it as native quality.
 

@@ -162,7 +162,7 @@ Manual install also works everywhere: copy the `skills/lipi` folder, keep its na
 
 ## Languages: 7 deep packs, all 22 scheduled languages mapped
 
-Deep packs, with a 614 entry phrasebook, confidence levels, local names, cities and localities with PIN codes:
+Deep packs, with a 1,028 entry phrasebook, confidence levels, local names, cities and localities with PIN codes:
 
 - Hindi, हिन्दी
 - Malayalam, മലയാളം

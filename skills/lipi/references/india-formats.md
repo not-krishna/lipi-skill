@@ -34,7 +34,7 @@ Applies to all 22 scheduled languages and every state and UT, deep pack or plann
 - Distance and weight examples local: 2 km away, 500 g, 1 litre milk.
 
 ## Planned languages, all regional compatibility
-- 7 deep packs: Hindi, Malayalam, Tamil, Telugu, Kannada, Bengali, Marathi, full 614 phrases, names, cities.
+- 7 deep packs: Hindi, Malayalam, Tamil, Telugu, Kannada, Bengali, Marathi, full 1,028 phrases, names, cities.
 - 15 planned: Assamese, Bodo, Dogri, Gujarati, Kashmiri, Konkani, Maithili, Manipuri, Nepali, Odia, Punjabi, Sanskrit, Santali, Sindhi, Urdu. Root from india-overview map plus this formats file, mark every string needs native review, never claim native quality.
 - RTL: Urdu, Kashmiri and Sindhi in Perso-Arabic script need RTL layout check, numbers and phone still LTR embedded.
 - Script check per language before shipping: font support, conjuncts, line height, text expansion 20 to 40 percent.

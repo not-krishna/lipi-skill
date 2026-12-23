@@ -16,7 +16,7 @@ Lipi is a free, open source AI agent skill that audits and localises apps and we
 
 ## Which Indian languages does Lipi support?
 
-Seven deep packs today: Hindi, Malayalam, Tamil, Telugu, Kannada, Bengali and Marathi. Each deep pack carries a 614 entry phrasebook with confidence levels, local names, and cities and localities with PIN codes. All 22 scheduled languages and every state and union territory are mapped in the architecture, with 15 more packs planned. For a planned language, Lipi still applies universal Indian formats and marks every translated string as needing native review.
+Seven deep packs today: Hindi, Malayalam, Tamil, Telugu, Kannada, Bengali and Marathi. Each deep pack carries a 1,028 entry phrasebook with confidence levels, local names, and cities and localities with PIN codes. All 22 scheduled languages and every state and union territory are mapped in the architecture, with 15 more packs planned. For a planned language, Lipi still applies universal Indian formats and marks every translated string as needing native review.
 
 ## How is Lipi different from machine translation?
 
