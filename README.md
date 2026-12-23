@@ -6,6 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Agent Skill](https://img.shields.io/badge/Agent%20Skill-SKILL.md-7c3aed.svg)](skills/lipi/SKILL.md)
 [![GitHub Developer Program](https://img.shields.io/badge/GitHub-Developer%20Program%20Member-181717.svg?logo=github)](https://docs.github.com/en/integrations/concepts/github-developer-program)
+[![Listed in Awesome Agent Skills](https://sagargupta.online/awesome-skills/badge.svg)](https://github.com/Sagargupta16/awesome-skills)
 
 **Your app speaks English. India does not.**
 
