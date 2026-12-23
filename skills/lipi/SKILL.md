@@ -11,6 +11,7 @@ Lipi roots products in India. Translation converts words; rooting makes a produc
 Establish before any work: state, language and script, city tier or rural/urban, audience age and context. If the user stated it, use it. If a `lipi.config.json` exists in the project, read it. Otherwise ask once, then offer to save it. Use references/india-overview.md to map state to language and check pack status.
 
 ## References
+- references/india-formats.md: currency, numbers, phone, UPI, PIN, dates, units for all regions. Load for every audit and root, deep or planned pack.
 - references/india-overview.md: all 22 scheduled languages, states and UTs, scripts, pack status. Read it when the target is outside the deep packs or the mapping is unclear.
 - Deep packs, load only the target language: references/malayalam.md, hindi.md, tamil.md, telugu.md, kannada.md, bengali.md, marathi.md. Each carries 614 phrases with confidence marks, names, cities and localities with PIN, formats and do/do-not notes.
 - references/data/lipi-data.json: the same brain as structured data, for scripts and bulk work.
@@ -29,11 +30,12 @@ End with a readiness score out of 100 and a fix list: fix first, fix later, opti
 ## Mode: root
 Make the changes, not just suggestions:
 1. Translate UI strings fully with natural app phrasing, never literal word swaps. Prefer the deep pack phrasebook when a string matches; respect its confidence marks.
-2. Replace Western mock names with local names; addresses with real localities, city, state and correct-range PIN; local phone formats.
-3. Localise dates (day first), currency (rupees, lakh/crore grouping), numbers, units and examples.
+2. Replace Western mock names with local names; addresses with real localities, city, state and correct-range PIN; local phone formats. Names and addresses only from target region pack, a name from another region is a bug same as a Western name.
+3. Localise money and formats per india-formats.md: $ and USD become ₹ with Indian grouping and lakh/crore words, mock prices become believable Indian prices, real amounts flagged never silently converted, dates day first, phone +91, UPI ID local handle, PIN 6 digit matching city, units km/kg/litre/°C.
 4. Work in real i18n files when present: JSON, ARB, strings.xml, Localizable.strings, PO. Otherwise edit copy in place only when the user asked.
 Hard rules:
 - Never break keys, placeholders, variables, ICU syntax or formatting tokens. After editing JSON string files, prove it: run scripts/check_placeholders.py SOURCE TARGET and report the result.
+- After editing, run scripts/check_india_formats.py TARGET and scripts/check_placeholders.py SOURCE TARGET, report both. Western leftover found means not done.
 - Never overwrite the source language unless explicitly asked.
 - Unknown or risky strings go to a needs-review list. Never guess a translation to fill a gap.
 - Brand names stay unless the user says otherwise.
