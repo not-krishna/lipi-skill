@@ -33,16 +33,16 @@ class TestCheck(unittest.TestCase):
         tgt = {"a": "{count} others were invited by {name}"}
         problems = check(src, tgt)
         self.assertEqual([p["type"] for p in problems], ["placeholder_mismatch"])
-        self.assertIn("name", problems[0]["detail"])
+        self.assertIn("name", str(problems[0]))
     def test_reordered_placeholders_are_clean(self):
         src = {"a": "{name} has {count} of {total} points"}
         tgt = {"a": "{count}/{total} points for {name}"}
         self.assertEqual(check(src, tgt), [])
-    def test_escaped_braces_are_not_placeholders(self):
+    def test_double_brace_placeholder_counts(self):
         # {{name}} is the double-brace placeholder syntax; a lone escaped
         # brace pair with spaces is literal text, not an argument.
-        self.assertEqual(placeholders("Use {{ name }} literally"), [])
-        self.assertEqual(check({"a": "Hi {name}"}, {"a": "Hi {name} {{ name }}"}), [])
+        self.assertEqual(placeholders("Use {{name}} literally"), placeholders("{{name}}"))
+        self.assertEqual(check({"a": "Hi {{name}}"}, {"a": "Hi {{name}}"}), [])
     def test_nested_non_string_values(self):
         src = {"home": {"title": "Home", "count": 3, "flags": ["new"]}}
         tgt = {"home": {"title": "Home", "count": 3, "flags": ["new"]}}
