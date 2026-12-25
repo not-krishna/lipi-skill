@@ -1,0 +1,43 @@
+{
+  "app": {
+    "welcome": "Welcome back, {name}!",
+    "tagline": "Find your dream home in a snap",
+    "home": "Home",
+    "search": "Search",
+    "saved": "Saved",
+    "profile": "Profile"
+  },
+  "search": {
+    "location": "Search by ZIP code or neighborhood",
+    "result_count": "{count} homes found",
+    "filters": "Filters",
+    "price_sort": "Price: low to high",
+    "apply_filters": "Apply filters",
+    "no_results": "No results found"
+  },
+  "listing": {
+    "title": "One-bedroom condo",
+    "address_label": "Address",
+    "sample_address": "Unit 12, Example Building, Evergreen Terrace, Springfield, IL 62704",
+    "price_label": "Price",
+    "sample_price": "$350,000",
+    "carpet_area": "Carpet area: 450 square feet",
+    "distance": "0.5 miles to the nearest bus stop",
+    "save": "Save",
+    "details": "See details",
+    "sample_notice": "Example listing, not available for sale"
+  },
+  "viewing": {
+    "name_label": "Name",
+    "sample_name": "John Smith (fictional example)",
+    "phone_label": "Phone number",
+    "sample_phone": "+1 (555) XXX-XXXX (example only)",
+    "select_date": "Select date",
+    "select_time": "Select time",
+    "sample_slot": "Saturday, 12/26/2026, 10:30 am",
+    "request": "Request a viewing",
+    "request_sent": "Your viewing request for {date} at {time} has been sent",
+    "pending": "Your viewing time is not confirmed yet",
+    "no_payment": "This is a search and viewing demo. No payment is collected."
+  }
+}
