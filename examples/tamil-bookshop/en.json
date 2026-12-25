@@ -1,0 +1,35 @@
+{
+  "app": {
+    "welcome": "Welcome back, {name}!",
+    "home": "Home",
+    "search": "Search",
+    "cart": "Cart",
+    "my_orders": "My orders"
+  },
+  "books": {
+    "search_hint": "Search for books",
+    "in_stock": "In stock",
+    "add_to_cart": "Add to cart",
+    "price": "$12.99"
+  },
+  "pickup": {
+    "heading": "Store pickup",
+    "sample_location": "Springfield, IL 62704",
+    "sample_distance": "2 miles away",
+    "sample_date": "Collect on 12/28/2026",
+    "ready": "Your books are ready for pickup"
+  },
+  "checkout": {
+    "heading": "Checkout",
+    "name": "Full name",
+    "sample_name": "John Smith",
+    "quantity": "Quantity: {count}",
+    "total": "Total",
+    "sample_total": "$34.99",
+    "payment_methods": "Payment methods",
+    "pay_now": "Pay now",
+    "place_order": "Place order",
+    "confirmation": "Order {order_id} confirmed",
+    "pay_with_upi": "Pay with UPI"
+  }
+}
